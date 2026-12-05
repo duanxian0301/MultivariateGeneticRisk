@@ -1,0 +1,10 @@
+environment_variable	default_relative_path
+INTERVAL_1KG_HM3_QCED_NOM	references/1kg_hm3_QCed_noM
+INTERVAL_1KG_PHASE3_EUR_BIM	references/1kg_phase3_EUR.bim
+INTERVAL_1KG_PHASE3_EUR_FAM	references/1kg_phase3_EUR.fam
+INTERVAL_EUR_W_LD_CHR	references/eur_w_ld_chr
+INTERVAL_HG19TOHG38_OVER_CHAIN_GZ	references/hg19ToHg38.over.chain.gz
+INTERVAL_PHASE0B_LDSC_REFERENCE_SHA256_TSV	references/PHASE0B_LDSC_REFERENCE_SHA256.tsv
+INTERVAL_PYTHON_EXE	references/python.exe
+INTERVAL_WORKSPACE	.
+INTERVAL_LDSC_PYTHON	python

@@ -1,0 +1,12 @@
+provider	input	version_or_sample_notes	access_route	release_handling
+Astle et al.	INTERVAL-only GWAS for 36 traits	GRCh37	https://ftp.sanger.ac.uk/pub/project/humgen/summary_statistics/human/2017-12-12/	Obtain from provider. Raw-file redistribution omitted.
+Akbari et al.	INTERVAL EUR GWAS for 63 traits	14 May 2025, GRCh37	https://ftp.sanger.ac.uk/pub/project/humgen/summary_statistics/sysmex_blood_cell_genetics/	Obtain from provider. Raw-file redistribution omitted.
+Zhou et al.	Covariance and relative contributions, original S2/S4 and S11/S14	Blood-cell complete-case N=18,310	https://doi.org/10.1016/j.xgen.2025.100847	Obtain from provider. Raw-file redistribution omitted.
+GWAS Catalog	Direct phenotypic factor GWAS	GCST90559243–GCST90559267, N=18,310	https://www.ebi.ac.uk/gwas/studies/GCST90559243	Obtain from provider. Raw-file redistribution omitted.
+Pan-UKB	EUR both-sex IRNT GWAS	Target-specific sample sizes	https://pan.ukbb.broadinstitute.org/downloads/	Obtain from provider. Raw-file redistribution omitted.
+Pan-UKB	EUR adjusted LD	Reference N=420,542	https://pan.ukbb.broadinstitute.org/docs/ld/index.html	Obtain from provider. Raw-file redistribution omitted.
+MVP	EUR blood cell GWAS	dbGaP phs002453	https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002453	Obtain from provider. Raw-file redistribution omitted.
+FinnGen	Disease evidence	Data Freeze 13	https://www.finngen.fi/en/access_results	Obtain from provider. Raw-file redistribution omitted.
+Neale Lab	UK Biobank disease evidence	Round 2	https://www.nealelab.is/uk-biobank	Obtain from provider. Raw-file redistribution omitted.
+PUMAS	1000 Genomes EUR reference for clumping	489 individuals	https://github.com/qlu-lab/PUMAS	Obtain from provider. Raw-file redistribution omitted.
+Tambets and Karjalainen resources	NMR structural benchmark	Details in Supplementary Data 8	Supplementary Data 8	Obtain from provider. Raw-file redistribution omitted.

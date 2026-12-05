@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release if you use this code."
+title: "MultivariateGeneticRisk: INTERVAL blood cell phenotypic and genetic architecture"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Jing
+repository-code: "https://github.com/duanxian0301/MultivariateGeneticRisk"
+license: MIT

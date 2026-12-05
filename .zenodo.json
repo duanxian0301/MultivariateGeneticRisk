@@ -1,0 +1,18 @@
+{
+  "title": "MultivariateGeneticRisk: INTERVAL blood cell phenotypic and genetic architecture",
+  "description": "Analysis and figure-generation software for multivariate genetic analysis of INTERVAL blood cell traits. The code archive includes frozen-model analyses, genetic\u2013phenotypic comparisons, external evidence assessment and publication plotting workflows.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Shen, Jing"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "GWAS",
+    "INTERVAL",
+    "blood cell traits",
+    "Genomic SEM",
+    "reproducibility"
+  ]
+}

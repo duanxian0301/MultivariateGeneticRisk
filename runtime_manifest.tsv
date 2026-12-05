@@ -1,0 +1,16 @@
+scope	component	version_or_requirement
+Figure reproduction smoke test	Python	3.10.16
+Figure reproduction smoke test	NumPy	2.0.1
+Figure reproduction smoke test	pandas	2.2.3
+Figure reproduction smoke test	Matplotlib	3.10.1
+Figure reproduction smoke test	Pillow	11.1.0
+Manuscript methods	LDSC Python 3 port	1.0.1
+Manuscript methods	GenomicSEM	0.0.5
+Local environment checked	R	4.4.0
+Local environment checked	psych	2.6.1
+Local environment checked	Matrix	1.7.4
+Local environment checked	GPArotation	2025.3.1
+Local environment checked	data.table	1.18.2.1
+Local environment checked	Rcpp	1.1.1
+Local environment checked	lavaan	0.6.21
+Full analysis	SciPy, Requests, Hail/PLINK and compiler as used by individual stages	Complete locked execution environment pending

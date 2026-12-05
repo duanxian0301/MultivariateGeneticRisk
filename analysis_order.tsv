@@ -1,0 +1,21 @@
+stage	entry_points	scope
+01_data_preparation	prepare_trait_gwas.py	See data and execution notes
+02_genetic_covariance	input.R; estimate.R; joint_ldsc.cpp; compare.R	See data and execution notes
+03_latent_factor_modeling	common.R	See data and execution notes
+03_latent_factor_modeling/stability	stability.R; parity.R; export_loadings.R; catalog.R; phenotype_and_verify.R	See data and execution notes
+03_latent_factor_modeling/measurement_model	fit.R; assemble.R	See data and execution notes
+04_multivariate_gwas/calibration	userGWAS_fixed.R; uncertainty.R; native_fixture.R; intercept_sensitivity.R; assemble.R	See data and execution notes
+04_multivariate_gwas	freeze.R; harmonize.R; hm3_dwls.py; assemble.py; finalize.py	See data and execution notes
+05_phenotypic_factor_comparison	compare.py	See data and execution notes
+05_phenotypic_factor_comparison/matched_inputs	base.py; scan.R; scores.py; rg_external.py; export_s2.R	See data and execution notes
+06_association_discovery	ld_loci.py	See data and execution notes
+06_association_discovery/published_comparison	compare_phen.py; prepare_four.py; summarize_four.py	See data and execution notes
+06_association_discovery/phenotypic_effects	cluster_audit.py; f10_audit.py; correspondence.py	See data and execution notes
+07_external_validation	targets.py; query_ranges.py; analyze.py; mvp_points.py	See data and execution notes
+07_external_validation/template_test	permutation.py	See data and execution notes
+08_polygenic_score_associations	rescue_inputs.py; ld_index.py; pan_ld.py; strict_ld.py; target_query.py; target_qc.py; score_rescue.py	See data and execution notes
+08_polygenic_score_associations/effect_summary	c4_audit.py	See data and execution notes
+09_disease_locus_analysis	c5_rescue.py; c5_overlap_weights.py	See data and execution notes
+09_disease_locus_analysis/interpretation	c5_extract.py; c5_interpret.py; c5_refs.py	See data and execution notes
+10_figure_generation	final_io.py; plot_common.py; figure2.py; figure3.py; figure4.py; figure5.py; figure6.py; supp_figure1.py; supp_figure2.py; supp_figure3.py; supp_figure4.py	Execute published figure target only after staging input
+10_figure_generation/score_and_disease	figure_7.py	Execute published figure target only after staging input
